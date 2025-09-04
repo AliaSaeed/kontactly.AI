@@ -1,0 +1,12 @@
+.hidden{
+    opacity: 0;
+    filter: blur(10px);
+    transition: all 1s ease;
+    transform: translateX(-20%);
+}
+.show{
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0);
+}
+
